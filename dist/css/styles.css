@@ -5,6 +5,8 @@
   --container-padding: 40px;
   --theme-color-accent: #e6514a;
   --theme-color-text-common: #00000a;
+  --font-family: "Montserrat", sans-serif;
+  --second-family: "SegoePrint", sans-serif;
 }
 
 /*
@@ -882,7 +884,18 @@ body {
 .block-benefits__column p {
   font-weight: 400;
   font-size: 16px;
+  height: 100%;
   color: #000;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+  -webkit-box-pack: end;
+      -ms-flex-pack: end;
+          justify-content: flex-end;
 }
 @media (max-width: 768px) {
   .block-benefits__column p {
@@ -890,9 +903,6 @@ body {
   }
 }
 .block-benefits__titles {
-  -webkit-box-flex: 1;
-      -ms-flex: 1 1 auto;
-          flex: 1 1 auto;
   -webkit-box-align: start;
       -ms-flex-align: start;
           align-items: start;
@@ -1313,6 +1323,13 @@ body {
   font-family: Montserrat;
   src: url("../fonts/Montserrat-Black.woff2") format("woff2");
   font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: SegoePrint;
+  src: url("../fonts/SegoePrint-Bold.woff2") format("woff2");
+  font-weight: 700;
   font-style: normal;
   font-display: swap;
 }
